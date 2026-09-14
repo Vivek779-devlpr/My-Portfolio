@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivek Biradar | AI Engineer Portfolio</title>
+<meta name="description" content="AI engineer portfolio for Vivek Biradar, showcasing CareerOS, MinDoc-AI, and AI product engineering work.">
+<style>
+  :root {
+    --bg: #090d14;
+    --bg-panel: #0e1521;
+    --panel-alt: #101b2d;
+    --green: #7ef7b5;
+    --pink: #ff7bb8;
+    --purple: #a48cff;
+    --text: #edf2ff;
+    --text-dim: #98a4be;
+    --line: rgba(255,255,255,0.08);
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(circle at top left, rgba(164,140,255,0.14), transparent 34%),
+      radial-gradient(circle at bottom right, rgba(255,123,184,0.12), transparent 26%),
+      var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 36px 36px;
+    pointer-events: none;
+    mask-image: radial-gradient(circle at center, black 12%, transparent 90%);
+    opacity: 0.7;
+  }
+
+  .wrap {
+    position: relative;
+    z-index: 1;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 56px 22px 96px;
+  }
+
+  .boot {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--green);
+    margin-bottom: 20px;
+  }
+  .boot .caret {
+    display: inline-block;
+    width: 8px;
+    height: 12px;
+    background: var(--green);
+    vertical-align: middle;
+    margin-left: 4px;
+    animation: blink 1s steps(1) infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .masthead {
+    background: linear-gradient(180deg, rgba(16,27,45,0.96), rgba(14,21,33,0.96));
+    border: 1px solid var(--line);
+    padding: 30px 24px 22px;
+    position: relative;
+  }
+  .bracket {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-color: var(--green);
+  }
+  .bracket.tl { top: 0; left: 0; border-top: 2px solid var(--green); border-left: 2px solid var(--green); }
+  .bracket.tr { top: 0; right: 0; border-top: 2px solid var(--green); border-right: 2px solid var(--green); }
+  .bracket.bl { bottom: 0; left: 0; border-bottom: 2px solid var(--green); border-left: 2px solid var(--green); }
+  .bracket.br { bottom: 0; right: 0; border-bottom: 2px solid var(--green); border-right: 2px solid var(--green); }
+
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(42px, 8vw, 68px);
+    line-height: 0.96;
+    letter-spacing: 0.04em;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .role-line {
+    margin: 0 0 20px;
+    color: var(--text-dim);
+    font-size: 15px;
+    max-width: 54ch;
+  }
+  .role-line strong { color: var(--pink); font-weight: 700; }
+
+  .field-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 18px;
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 12px;
+  }
+  .field { display: flex; gap: 8px; flex-wrap: wrap; }
+  .label { color: var(--text-dim); }
+  .field a, .field .val { color: var(--text); text-decoration: none; }
+  .field a:hover { color: var(--green); }
+
+  section { margin-top: 52px; }
+  .section-tag {
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--purple);
+    margin-bottom: 10px;
+  }
+  h2.section-title {
+    margin: 0 0 16px;
+    font-size: clamp(28px, 5vw, 36px);
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .intro-panel p, .entry p, .pitch-panel p {
+    margin: 0 0 14px;
+    color: var(--text);
+    font-size: 15px;
+  }
+  .intro-panel p:last-child, .entry p:last-child, .pitch-panel p:last-child { margin-bottom: 0; }
+  .hl { color: var(--green); }
+
+  .entry {
+    background: rgba(14,21,33,0.9);
+    border-left: 3px solid var(--green);
+    border: 1px solid var(--line);
+    padding: 20px 22px 18px;
+    margin-bottom: 18px;
+  }
+  .entry-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .entry-head h3 {
+    margin: 0;
+    font-size: clamp(24px, 4vw, 30px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--green);
+    text-transform: uppercase;
+  }
+  .status .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--green);
+  }
+  .entry .summary {
+    color: var(--text-dim);
+    margin-bottom: 12px;
+  }
+  .entry-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+  }
+  .entry-links a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 12px;
+    color: var(--bg);
+    background: var(--green);
+    font-weight: 700;
+  }
+  .entry-links a.secondary {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--line);
+  }
+  .entry-links a.secondary:hover { border-color: var(--pink); color: var(--pink); }
+
+  .also-building {
+    padding: 14px 16px;
+    border-left: 3px solid var(--pink);
+    background: rgba(255,255,255,0.02);
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: var(--text-dim);
+    max-width: 64ch;
+  }
+  .also-building .tag { color: var(--pink); }
+
+  .pitch-panel {
+    padding: 20px 18px;
+    border: 1px solid rgba(126,247,181,0.5);
+    background: rgba(11,17,26,0.9);
+    max-width: 64ch;
+  }
+  .pitch-label {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--green);
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .pitch-panel p {
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #d7e6ff;
+  }
+  .copy-btn {
+    margin-top: 16px;
+    border: 1px solid var(--green);
+    background: transparent;
+    color: var(--green);
+    cursor: pointer;
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    padding: 8px 14px;
+    text-transform: uppercase;
+  }
+  .copy-btn:hover { background: var(--green); color: var(--bg); }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--text-dim);
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 12px;
+  }
+  footer a { color: var(--pink); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 640px) {
+    .field-grid { grid-template-columns: 1fr; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .masthead, .entry, .pitch-panel { padding-left: 16px; padding-right: 16px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .boot .caret { animation: none; }
+  }
+</style>
+</head>
+<body>
+<div class="glow-orb g1"></div>
+<div class="glow-orb g2"></div>
+
+<div class="wrap">
+
+  <div class="boot">&gt; loading applicant_profile.exe<span class="caret"></span></div>
+
+  <header class="masthead">
+    <span class="bracket tl"></span><span class="bracket tr"></span><span class="bracket bl"></span><span class="bracket br"></span>
+    <h1>VIVEK BIRADAR</h1>
+    <p class="role-line">Final-year CS student. Builds with <strong>frontier model APIs directly</strong> — not no-code tools.</p>
+    <div class="field-grid">
+      <div class="field"><span class="label">APPLYING_TO:</span><span class="val">AI Engineer Intern, Crework Labs</span></div>
+      <div class="field"><span class="label">EMAIL:</span><a href="mailto:vivekbiradar2006@gmail.com">vivekbiradar2006@gmail.com</a></div>
+      <div class="field"><span class="label">GITHUB:</span><a href="https://github.com/Vivek779-devlpr" target="_blank" rel="noopener">Vivek779-devlpr</a></div>
+      <div class="field"><span class="label">LINKEDIN:</span><a href="https://linkedin.com/in/vivek-biradar-9228d53" target="_blank" rel="noopener">vivek-biradar-9228d53</a></div>
+    </div>
+  </header>
+
+  <section>
+    <div class="section-tag">// 01</div>
+    <h2 class="section-title">Why This Role</h2>
+    <div class="intro-panel">
+      <p>My work integrates LLM APIs <span class="hl">directly</span> into production interfaces — no Zapier, no Make, no n8n. Every project below required the model to reason correctly under real constraints, not simply move data between two connected tools.</p>
+      <p>What I haven't yet done is point that at someone else's operational workflow — an inbox, a form, a calendar. That's precisely the gap this internship closes. I follow model releases closely enough to know what became possible last week that wasn't the week before, and I want to convert that awareness into shipped work on a weekly cadence.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-tag">// 02</div>
+    <h2 class="section-title">Shipped</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>CareerOS</h3>
+        <span class="status"><span class="dot"></span>LIVE</span>
+      </div>
+      <p class="summary">An AI career intelligence platform. A user submits their current role and skill set, selects a target role, and the system maps the gap into a structured recommendation and learning path.</p>
+      <p class="detail">The interesting problem wasn't the interface — it was a reasoning failure in the recommendation engine. When the target role sat close to the current one, output quality was strong. When the gap was large — Software Engineer to CEO, for example — the model kept anchoring on the user's existing technical skills instead of the target role's actual requirements. I isolated the failure and rebuilt the prompt against five distinct strategies — plain instruction, role assignment, added context and motivation, few-shot examples, and step-by-step decomposition — comparing outputs at each stage until the recommendation logic consistently reflected the target role rather than the one being left behind.</p>
+      <div class="entry-links">
+        <a href="https://career-os-lyart-three.vercel.app/" target="_blank" rel="noopener">VIEW LIVE</a>
+        <a class="secondary" href="https://github.com/Vivek779-devlpr/CareerOS" target="_blank" rel="noopener">SOURCE</a>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>MinDoc-AI</h3>
+        <span class="status"><span class="dot"></span>LIVE</span>
+      </div>
+      <p class="summary">Converts scattered technical material — code, notes, API references, half-finished docs — into structured documentation and summaries.</p>
+      <p class="detail">Developers typically already have the information they need; it simply isn't organized into something readable. MinDoc-AI processes the raw material and generates that structure directly, removing the manual writing step entirely. The underlying pattern — unstructured input in, a clean documented artifact out, no manual step between — is close to the shape of workflow this role is built around.</p>
+      <div class="entry-links">
+        <a href="https://mindoc-ai.vercel.app/" target="_blank" rel="noopener">VIEW LIVE</a>
+        <a class="secondary" href="https://github.com/Vivek779-devlpr/MinDoc-Project" target="_blank" rel="noopener">SOURCE</a>
+      </div>
+    </div>
+
+    <div class="also-building"><span class="tag">ALSO_BUILDING:</span> MarketMind — a market analytics tool combining real dataset uploads with AI-generated insights and forecasting. Still in active development; no public link yet, but I can walk through it directly.</div>
+  </section>
+
+  <section>
+    <div class="section-tag">// 03</div>
+    <h2 class="section-title">For The Email</h2>
+    <div class="pitch-panel">
+      <span class="pitch-label">&gt; payload — 3-4 lines, ready to paste</span>
+      <p id="pitchText">I build directly on frontier model APIs rather than chaining no-code tools, because that's the only way to actually understand what a new model release unlocks. On CareerOS, I diagnosed and corrected an LLM reasoning failure by testing five distinct prompting strategies until the output was reliable. I work solo, ship quickly, and document every build as I go — which maps closely onto what this role requires. I'd rather spend the next few months inside the model-release cycle than reading about it afterward.</p>
+          <button class="copy-btn" id="copyBtn" type="button" aria-label="Copy pitch text">COPY TEXT</button>
+    </div>
+  </section>
+
+  <footer>
+    <div>vivekbiradar2006@gmail.com &nbsp;/&nbsp; <a href="https://github.com/Vivek779-devlpr" target="_blank" rel="noopener">github</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/vivek-biradar-9228d53" target="_blank" rel="noopener">linkedin</a></div>
+  </footer>
+
+</div>
+<script>
+  function copyPitch(){
+    const text = document.getElementById('pitchText').innerText;
+    const btn = document.getElementById('copyBtn');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){
+        btn.textContent = 'COPIED';
+        btn.classList.add('copied');
+        setTimeout(function(){
+          btn.textContent = 'COPY TEXT';
+          btn.classList.remove('copied');
+        }, 1800);
+      }).catch(function(){
+        btn.textContent = 'COPY FAILED';
+        setTimeout(function(){ btn.textContent = 'COPY TEXT'; }, 1600);
+      });
+    } else {
+      btn.textContent = 'NO CLIPBOARD';
+      setTimeout(function(){ btn.textContent = 'COPY TEXT'; }, 1600);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyPitch);
+</script>
+</body>
+</html>
