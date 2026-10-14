@@ -3,83 +3,106 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Vivek Biradar is an AI Engineer and software builder creating AI-powered products, interfaces, and systems." />
-    <meta property="og:title" content="Vivek Biradar | AI Engineer Portfolio" />
-    <meta property="og:description" content="AI engineer and software developer building LLM-powered products, user experiences, and systems with real-world purpose." />
-    <meta name="theme-color" content="#e7e1d6" />
-    <title>Vivek Biradar | AI Engineer Portfolio</title>
+    <meta name="description" content="Vivek Biradar is a Computer Science undergraduate building full-stack web applications and AI-powered products." />
+    <meta property="og:title" content="Vivek Biradar | Software Developer Portfolio" />
+    <meta property="og:description" content="Computer Science undergraduate with practical experience in full-stack development and AI-powered applications." />
+    <meta name="theme-color" content="#f5f0e8" />
+    <title>Vivek Biradar | Software Developer Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="page-grid"></div>
+    <div class="cursor cursor-dot" aria-hidden="true"></div>
+    <div class="cursor cursor-ring" aria-hidden="true"></div>
+    <div class="page-grid" aria-hidden="true"></div>
 
     <header class="topbar">
-      <div class="brand-box">PORTFOLIO</div>
-      <nav class="site-nav" aria-label="Main navigation">
+      <a class="brand-box" href="#top" aria-label="Go to top">Portfolio</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#expertise">Expertise</a>
+        <a href="#approach">AI Engineering Approach</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#learning">Learning</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
 
-    <main class="hero-stage">
+    <main id="top" class="hero-stage">
       <div class="floating-tag year-tag">2026</div>
-      <div class="floating-tag dark-block">AI THUB</div>
-      <div class="floating-tag open-tag">Open to work</div>
-      <div class="linkedin-badge">in</div>
-      <div class="floating-tag green-tag">ML Systems</div>
+      <div class="floating-tag dark-block">AI</div>
+      <div class="floating-tag open-tag">CS undergraduate</div>
+      <div class="linkedin-badge" aria-label="LinkedIn badge">in</div>
+      <div class="floating-tag green-tag">LLM workflows</div>
       <div class="floating-tag email-tag">Email</div>
       <div class="floating-tag llm-tag">LLMs</div>
 
-      <div class="hero-copy-wrap">
-        <div class="intro-pill"><span class="dot"></span> HELLO WORLD</div>
-        <h1>VIVEK</h1>
-        <div class="name-banner">BIRADAR</div>
+      <div class="hero-copy-wrap reveal">
+        <div class="intro-pill"><span class="dot"></span> Computer Science undergraduate</div>
+        <h1>Vivek</h1>
+        <div class="name-banner">Biradar</div>
 
         <div class="role-row">
-          <span class="role-badge">&gt; AI Engineer</span>
+          <span class="role-badge">Full-stack development • AI-powered applications</span>
         </div>
 
+        <p class="hero-lead">
+          I build web applications and AI-powered products with React, Next.js, Python, SQL, and REST APIs.
+          My project work includes frontend and backend integration, LLM workflows, and iterative product development.
+        </p>
+
         <div class="cta-row">
-          <a class="btn btn-dark" href="#projects">View Projects</a>
-          <a class="btn btn-yellow" href="resume/Vivek_Biradar_AI_Full_Stack_Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+          <a class="btn btn-dark" href="#projects">Explore projects</a>
+          <a class="btn btn-yellow" href="resume/Vivek_Biradar_AI_Full_Stack_Resume.pdf" target="_blank" rel="noopener noreferrer">Download resume</a>
+        </div>
+
+        <div class="social-row" aria-label="Social links">
+          <a href="https://github.com/Vivek779-devlpr" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/vivek-biradar-9228d53" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:vivekbiradar2006@gmail.com">Email</a>
         </div>
       </div>
 
-      <div class="scroll-indicator">
-        <span>SCROLL</span>
+      <div class="scroll-indicator reveal">
+        <span>Scroll</span>
         <div class="mouse-wheel"><span></span></div>
       </div>
     </main>
 
-    <section id="about" class="content-section">
+    <section id="about" class="content-section reveal">
       <div class="section-heading">
         <p>About</p>
-        <h2>AI engineer building practical products.</h2>
+        <h2>Computer Science student building useful software.</h2>
       </div>
 
       <div class="about-grid">
         <div class="about-card">
           <p>
-            I build AI-powered products, interfaces, and software systems that sit at the intersection
-            of engineering, product thinking, and practical user experience.
+            I am a Computer Science undergraduate with practical experience building full-stack web applications and
+            AI-powered products. My work includes frontend development, REST API integration, and connecting AI services
+            to clear user workflows.
           </p>
           <p>
-            My work focuses on LLM-based applications, AI workflows, frontend engineering, prompt and
-            output design, API integration, and building useful tools people can actually use.
+            I am interested in Generative AI, large language models, and agentic AI, alongside modern software
+            engineering. I use project work to strengthen my skills in React, Next.js, Python, SQL, Git, and GitHub.
           </p>
         </div>
 
         <div class="metrics-grid">
           <div class="metric-box">
             <span>Build</span>
-            <p>Product ideas into working interfaces and workflows.</p>
+            <p>Application ideas into working experiences and workflows.</p>
           </div>
           <div class="metric-box">
             <span>Test</span>
-            <p>Validate AI behavior with real-world tasks and iteration.</p>
+            <p>Validate AI outputs with real tasks and practical iteration.</p>
           </div>
           <div class="metric-box">
             <span>Debug</span>
@@ -87,144 +110,387 @@
           </div>
           <div class="metric-box">
             <span>Deploy</span>
-            <p>Turn experiments into usable products with polish.</p>
+            <p>Turn prototypes into usable products with a clear interface.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="expertise" class="content-section">
+    <section id="approach" class="content-section reveal">
       <div class="section-heading">
-        <p>Expertise</p>
-        <h2>What I work on.</h2>
+        <p>AI Engineering Approach</p>
+        <h2>Building with the model, not around it.</h2>
       </div>
 
       <div class="expertise-grid">
         <article class="info-card">
-          <span>AI & GenAI</span>
+          <span>LLM Integration</span>
           <ul>
-            <li>LLM applications</li>
-            <li>Prompt engineering</li>
-            <li>AI product design</li>
-            <li>Structured outputs</li>
+            <li>Direct API-driven product workflows</li>
+            <li>Prompt design and iteration</li>
+            <li>Structured responses for dependable UI output</li>
+            <li>UX patterns that make AI decisions understandable</li>
           </ul>
         </article>
 
         <article class="info-card">
-          <span>Software</span>
+          <span>Frontend Systems</span>
           <ul>
-            <li>JavaScript</li>
-            <li>React</li>
-            <li>Python</li>
-            <li>REST APIs</li>
+            <li>Responsive interfaces for AI products</li>
+            <li>Clean user flows and product interactions</li>
+            <li>Polished frontend implementation</li>
+            <li>Frontend + backend handoff for deployment</li>
           </ul>
         </article>
 
         <article class="info-card">
-          <span>Product</span>
+          <span>Practical Iteration</span>
           <ul>
-            <li>Frontend UX</li>
-            <li>Prototype building</li>
-            <li>Iteration</li>
-            <li>Deployment</li>
+            <li>Failure analysis and repro cases</li>
+            <li>Prompt and context refinement</li>
+            <li>Debugging model behavior under constraints</li>
+            <li>Shipping useful improvements incrementally</li>
           </ul>
         </article>
       </div>
     </section>
 
-    <section id="projects" class="content-section">
+    <section id="projects" class="content-section reveal">
       <div class="section-heading">
         <p>Projects</p>
         <h2>Selected builds.</h2>
       </div>
 
       <div class="project-stack">
-        <article class="project-card">
-          <div class="project-head">
-            <div>
-              <p>Featured</p>
-              <h3>CareerOS</h3>
+        <article class="project-card project-featured">
+          <div class="project-visual visual-careeros" aria-hidden="true">
+            <div class="mini-window mini-window--top"></div>
+            <div class="mini-window mini-window--left"></div>
+            <div class="mini-window mini-window--right"></div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-head">
+              <div>
+                <p>FlyRank internship project</p>
+                <h3>CareerOS</h3>
+              </div>
+              <span class="badge live">Live</span>
             </div>
-            <span class="badge live">Live</span>
-          </div>
-          <p>
-            AI career guidance platform combining role analysis, skills mapping, and personalized roadmaps.
-          </p>
-          <div class="tag-row">
-            <span>AI</span>
-            <span>React</span>
-            <span>Groq</span>
-            <span>Vercel</span>
-          </div>
-          <div class="project-links">
-            <a href="https://career-os-lyart-three.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
-            <a href="https://github.com/Vivek779-devlpr/CareerOS.git" target="_blank" rel="noreferrer">GitHub</a>
+            <p>
+              Career guidance application developed in the context of my FlyRank Frontend AI Engineering internship.
+              Its live onboarding collects a current role and skills, a target role, and learning preferences for a career map.
+            </p>
+            <div class="tag-row">
+              <span>React</span>
+              <span>Groq</span>
+              <span>Vercel</span>
+              <span>REST API</span>
+            </div>
+            <ul class="project-points">
+              <li>Current-profile and target-role onboarding</li>
+              <li>Skill-gap analysis and career-map generation</li>
+              <li>Role-focused recommendations and learning roadmap</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://career-os-lyart-three.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+              <a href="https://github.com/Vivek779-devlpr/CareerOS.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
           </div>
         </article>
 
         <article class="project-card">
-          <div class="project-head">
-            <div>
-              <p>AI Tool</p>
-              <h3>MinDoc-AI</h3>
+          <div class="project-visual visual-mindoc" aria-hidden="true">
+            <div class="doc-header"></div>
+            <div class="doc-body"></div>
+            <div class="doc-pill"></div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-head">
+              <div>
+                <p>AI tool</p>
+                <h3>MinDoc-AI</h3>
+              </div>
+              <span class="badge live">Live</span>
             </div>
-            <span class="badge live">Live</span>
-          </div>
-          <p>
-            Documentation and knowledge organization assistant to structure technical information in a cleaner format.
-          </p>
-          <div class="tag-row">
-            <span>Next.js</span>
-            <span>AI</span>
-            <span>Docs</span>
-          </div>
-          <div class="project-links">
-            <a href="https://mindoc-ai.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
-            <a href="https://github.com/Vivek779-devlpr/MinDoc-Project" target="_blank" rel="noreferrer">GitHub</a>
+            <p>
+              Document-focused knowledge workspace. Its live interface surfaces notes, documents, collections, AI Search,
+              daily summaries, and a knowledge graph.
+            </p>
+            <div class="tag-row">
+              <span>Next.js</span>
+              <span>Knowledge workspace</span>
+              <span>AI Search</span>
+            </div>
+            <ul class="project-points">
+              <li>Notes, documents, and collections</li>
+              <li>AI Search and daily summary areas</li>
+              <li>Knowledge graph section in the live interface</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://mindoc-ai.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+              <a href="https://github.com/Vivek779-devlpr/MinDoc-Project" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
           </div>
         </article>
 
         <article class="project-card">
-          <div class="project-head">
-            <div>
-              <p>Prototype</p>
-              <h3>MarketMind</h3>
-            </div>
-            <span class="badge warning">Prototype</span>
+          <div class="project-visual visual-marketmind" aria-hidden="true">
+            <div class="bar bar-1"></div>
+            <div class="bar bar-2"></div>
+            <div class="bar bar-3"></div>
+            <div class="ring"></div>
           </div>
-          <p>
-            Generative-AI platform for SME intelligence workflows, business data processing, and strategic insight generation.
-          </p>
-          <div class="tag-row">
-            <span>AI</span>
-            <span>Vite</span>
-            <span>Data</span>
+
+          <div class="project-body">
+            <div class="project-head">
+              <div>
+                <p>Prototype</p>
+                <h3>MarketMind</h3>
+              </div>
+              <span class="badge warning">Prototype</span>
+            </div>
+            <p>
+              Generative AI-powered sales and marketing intelligence platform concept for SMEs. Its technology context
+              includes React, Vite, Supabase, Groq, and Gemini APIs; analytics capabilities remain at concept or development stage.
+            </p>
+            <div class="tag-row">
+              <span>React</span>
+              <span>Vite</span>
+              <span>Supabase</span>
+              <span>Groq</span>
+              <span>Gemini</span>
+            </div>
+            <ul class="project-points">
+              <li>Sales and marketing intelligence for SMEs</li>
+              <li>Analytics workflows are exploratory, not presented as complete features</li>
+            </ul>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="experience" class="content-section">
+    <section class="content-section reveal" id="case-study">
       <div class="section-heading">
-        <p>Experience</p>
-        <h2>Product and engineering work.</h2>
+        <p>Case Study</p>
+        <h2>CareerOS engineering investigation.</h2>
       </div>
 
-      <div class="timeline-card">
-        <div class="timeline-dot"></div>
-        <div>
-          <p class="mini-label">Frontend AI Engineering Intern</p>
-          <h3>FlyRank</h3>
-          <ul>
-            <li>Built AI-supported user interfaces and product flows.</li>
-            <li>Worked with prompt strategies, model output refinement, and integration patterns.</li>
-            <li>Designed and developed AI-based product prototypes for real-world use.</li>
-          </ul>
+      <div class="case-study-card">
+        <div class="study-grid">
+          <article>
+            <h3>Overview</h3>
+            <p>
+              CareerOS helps users choose a target role, compare their current skill profile, and receive guidance on what
+              to learn next. The product centers on a practical question: how do you keep recommendations grounded in the
+              user’s goal instead of their current identity?
+            </p>
+          </article>
+
+          <article>
+            <h3>Product workflow</h3>
+            <p>
+              A user enters their current role and skills, chooses a target role, and receives structured recommendations.
+              The system breaks the gap into actionable steps, including roadmap suggestions and next actions tailored to the
+              target direction.
+            </p>
+          </article>
+
+          <article>
+            <h3>Architecture</h3>
+            <p>
+              The frontend collects and presents user input. A Vercel API layer handles requests and calls the Groq API,
+              with structured JSON responses returning role analysis, learning suggestions, and action-oriented output.
+            </p>
+          </article>
+
+          <article>
+            <h3>Technical decisions</h3>
+            <p>
+              The implementation relies on explicit prompting, contextual role information, and constrained output formatting
+              to keep recommendations consistent and application-ready.
+            </p>
+          </article>
+        </div>
+
+        <div class="architecture-flow" aria-label="CareerOS architecture flow">
+          <div class="flow-block">User input</div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-block">Frontend form</div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-block">Vercel API</div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-block">Groq model</div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-block">Structured recommendations</div>
+        </div>
+
+        <div class="study-detail-grid">
+          <article>
+            <h3>Engineering challenge</h3>
+            <p>
+              The main issue was recommendation drift: when a user wanted to move from one role to another, the model often
+              overemphasized their existing skills instead of prioritizing the target role requirements. That mismatch made the
+              guidance feel anchored to the wrong identity.
+            </p>
+          </article>
+          <article>
+            <h3>Iteration</h3>
+            <p>
+              I investigated the failure by comparing prompt strategies and introducing clearer role-focused context. The
+              refinement shifted the model from "what you already do" toward "what the target role requires," improving the
+              usefulness of the roadmap and recommendations.
+            </p>
+          </article>
+          <article>
+            <h3>Validation</h3>
+            <p>
+              Validation was practical and iterative: I tested prompts and output quality against real role transitions,
+              checked whether recommendations aligned with the stated target role, and refined the context until the responses
+              behaved more predictably. This was informal, evidence-based iteration rather than a formal benchmark process.
+            </p>
+          </article>
+          <article>
+            <h3>Limitations</h3>
+            <p>
+              The system depends on prompt quality and contextual framing, and it is best understood as a useful guidance tool
+              rather than a guaranteed decision engine. Recommendations are most effective when the user provides clear role and
+              skill information.
+            </p>
+          </article>
         </div>
       </div>
     </section>
 
-    <footer id="contact" class="site-footer">
+    <section id="experience" class="content-section reveal">
+      <div class="section-heading">
+        <p>Experience</p>
+        <h2>Hands-on product and engineering work.</h2>
+      </div>
+
+      <div class="timeline-wrap">
+        <article class="timeline-card">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <p class="mini-label">Frontend AI Engineering Intern</p>
+            <h3>FlyRank</h3>
+            <p>
+              Frontend AI Engineering internship experience that included developing CareerOS, a career guidance application.
+              The work focused on translating AI capabilities into clear user-facing flows.
+            </p>
+            <ul>
+              <li>Built and refined AI-assisted interface flows.</li>
+              <li>Worked with prompt strategies and model output refinement.</li>
+              <li>Explored real product feedback loops for AI-enabled experiences.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="content-section reveal">
+      <div class="section-heading">
+        <p>Skills</p>
+        <h2>Technical foundation.</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Programming</h3>
+          <div class="pill-list">
+            <span>Python</span>
+            <span>Java</span>
+              <span>JavaScript</span>
+              <span>SQL</span>
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <h3>AI & GenAI</h3>
+          <div class="pill-list">
+            <span>LLM APIs</span>
+            <span>Prompt engineering</span>
+            <span>Structured JSON</span>
+            <span>Model debugging</span>
+            <span>AI product workflows</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <h3>Frontend</h3>
+          <div class="pill-list">
+            <span>React</span>
+            <span>Next.js</span>
+            <span>Vite</span>
+            <span>Responsive design</span>
+            <span>UX implementation</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <h3>APIs & tooling</h3>
+          <div class="pill-list">
+            <span>REST APIs</span>
+            <span>Vercel</span>
+            <span>GitHub</span>
+            <span>Deployment</span>
+            <span>Debugging</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="learning" class="content-section reveal">
+      <div class="section-heading">
+        <p>Learning</p>
+        <h2>Programs and credentials.</h2>
+      </div>
+
+      <div class="learning-grid">
+        <article class="learning-group">
+          <h3>Cloud Fundamentals</h3>
+          <div class="learning-item">
+            <div><p>AWS Cloud Practitioner Essentials</p><span>Amazon Web Services</span></div>
+            <span class="learning-type">Course</span>
+          </div>
+        </article>
+
+        <article class="learning-group">
+          <h3>Generative AI and Claude</h3>
+          <div class="learning-item"><div><p>AI Fluency for Builders</p><span>Anthropic</span></div><span class="learning-type">Learning program</span></div>
+          <div class="learning-item"><div><p>Understanding Claude's Capabilities and Limitations</p><span>Anthropic</span></div><span class="learning-type">Course</span></div>
+          <div class="learning-item"><div><p>Claude Cowork</p><span>Anthropic</span></div><span class="learning-type">Learning program</span></div>
+          <div class="learning-item"><div><p>Claude Code in Action</p><span>Anthropic</span></div><span class="learning-type">Course</span></div>
+          <div class="learning-item"><div><p>Claude Platform 101</p><span>Anthropic</span></div><span class="learning-type">Course</span></div>
+        </article>
+
+        <article class="learning-group">
+          <h3>AI Agents and MCP</h3>
+          <div class="learning-item"><div><p>Introduction to MCP</p><span>Anthropic</span></div><span class="learning-type">Course</span></div>
+          <div class="learning-item"><div><p>MCP Advanced Topics</p><span>Anthropic</span></div><span class="learning-type">Course</span></div>
+          <div class="learning-item"><div><p>AI Agents Learning Path</p><span>Analytics Vidhya</span></div><span class="learning-type">Learning path</span></div>
+        </article>
+
+        <article class="learning-group">
+          <h3>AI Application Development</h3>
+          <div class="learning-item"><div><p>GPT-4 Foundations: Building AI-Powered Applications</p><span>LinkedIn Learning</span></div><span class="learning-type">Course</span></div>
+        </article>
+
+        <article class="learning-group">
+          <h3>Data Analytics and AI/ML</h3>
+          <div class="learning-item"><div><p>GenAI-Powered Data Analytics Job Simulation</p><span>Tata iQ / Forage</span></div><span class="learning-type">Job simulation</span></div>
+          <div class="learning-item"><div><p>Remote Summer Learning Internship in Data Analytics and AI/ML</p><span>CSRbox and IBM</span></div><span class="learning-type">Learning internship</span></div>
+        </article>
+      </div>
+
+      <p class="learning-note">Anthropics learning certifications was done under my FlyRank FrontEnd AI Engineering internship.</p>
+      </div>
+    </section>
+
+    <footer id="contact" class="site-footer reveal">
       <div class="footer-wrap">
         <div>
           <p class="mini-label">Contact</p>
@@ -233,9 +499,9 @@
 
         <div class="footer-links">
           <a href="mailto:vivekbiradar2006@gmail.com">Email</a>
-          <a href="https://github.com/Vivek779-devlpr" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/vivek-biradar-9228d53" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="resume/Vivek_Biradar_AI_Full_Stack_Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+          <a href="https://github.com/Vivek779-devlpr" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/vivek-biradar-9228d53" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="resume/Vivek_Biradar_AI_Full_Stack_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
         </div>
       </div>
     </footer>

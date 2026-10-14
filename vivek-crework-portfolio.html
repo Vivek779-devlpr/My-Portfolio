@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vivek Biradar | AI Engineer Portfolio</title>
-<meta name="description" content="AI engineer portfolio for Vivek Biradar, showcasing CareerOS, MinDoc-AI, and AI product engineering work.">
+<title>Vivek Biradar | Software Developer Portfolio</title>
+<meta name="description" content="Computer Science undergraduate portfolio featuring full-stack projects and AI-powered applications.">
 <style>
   :root {
-    --bg: #090d14;
-    --bg-panel: #0e1521;
-    --panel-alt: #101b2d;
-    --green: #7ef7b5;
-    --pink: #ff7bb8;
-    --purple: #a48cff;
-    --text: #edf2ff;
-    --text-dim: #98a4be;
-    --line: rgba(255,255,255,0.08);
+    --bg: #f5f0e8;
+    --bg-panel: #fffaf2;
+    --panel-alt: #f9f5ef;
+    --green: #7ae9a4;
+    --pink: #f0bfd5;
+    --purple: #63b9ff;
+    --text: #14140f;
+    --text-dim: #4d4d46;
+    --line: rgba(20,20,15,0.18);
   }
 
   * { box-sizing: border-box; }
@@ -23,8 +23,8 @@
   body {
     margin: 0;
     background:
-      radial-gradient(circle at top left, rgba(164,140,255,0.14), transparent 34%),
-      radial-gradient(circle at bottom right, rgba(255,123,184,0.12), transparent 26%),
+      radial-gradient(circle at top left, rgba(99,185,255,0.18), transparent 34%),
+      radial-gradient(circle at bottom right, rgba(240,191,213,0.16), transparent 26%),
       var(--bg);
     color: var(--text);
     font-family: "Segoe UI", Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
@@ -38,7 +38,7 @@
     content: "";
     position: fixed;
     inset: 0;
-    background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-image: linear-gradient(rgba(20,20,15,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(20,20,15,0.04) 1px, transparent 1px);
     background-size: 36px 36px;
     pointer-events: none;
     mask-image: radial-gradient(circle at center, black 12%, transparent 90%);
@@ -72,7 +72,7 @@
   @keyframes blink { 50% { opacity: 0; } }
 
   .masthead {
-    background: linear-gradient(180deg, rgba(16,27,45,0.96), rgba(14,21,33,0.96));
+    background: linear-gradient(180deg, rgba(255,255,255,0.84), rgba(255,255,255,0.56));
     border: 1px solid var(--line);
     padding: 30px 24px 22px;
     position: relative;
@@ -102,7 +102,7 @@
     font-size: 15px;
     max-width: 54ch;
   }
-  .role-line strong { color: var(--pink); font-weight: 700; }
+  .role-line strong { color: #8a405d; font-weight: 700; }
 
   .field-grid {
     display: grid;
@@ -124,7 +124,7 @@
     font-size: 11px;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: var(--purple);
+    color: #28618a;
     margin-bottom: 10px;
   }
   h2.section-title {
@@ -141,10 +141,10 @@
     font-size: 15px;
   }
   .intro-panel p:last-child, .entry p:last-child, .pitch-panel p:last-child { margin-bottom: 0; }
-  .hl { color: var(--green); }
+  .hl { color: var(--text); font-weight: 700; }
 
   .entry {
-    background: rgba(14,21,33,0.9);
+    background: var(--bg-panel);
     border-left: 3px solid var(--green);
     border: 1px solid var(--line);
     padding: 20px 22px 18px;
@@ -171,7 +171,7 @@
     font-family: "SFMono-Regular", Consolas, monospace;
     font-size: 11px;
     letter-spacing: 0.08em;
-    color: var(--green);
+    color: var(--text);
     text-transform: uppercase;
   }
   .status .dot {
@@ -197,7 +197,7 @@
     display: inline-block;
     text-decoration: none;
     padding: 8px 12px;
-    color: var(--bg);
+    color: var(--text);
     background: var(--green);
     font-weight: 700;
   }
@@ -223,13 +223,13 @@
   .pitch-panel {
     padding: 20px 18px;
     border: 1px solid rgba(126,247,181,0.5);
-    background: rgba(11,17,26,0.9);
+    background: var(--bg-panel);
     max-width: 64ch;
   }
   .pitch-label {
     display: block;
     margin-bottom: 12px;
-    color: var(--green);
+    color: var(--text);
     font-family: "SFMono-Regular", Consolas, monospace;
     font-size: 11px;
     letter-spacing: 0.08em;
@@ -239,13 +239,13 @@
     font-family: "SFMono-Regular", Consolas, monospace;
     font-size: 13px;
     line-height: 1.7;
-    color: #d7e6ff;
+    color: var(--text);
   }
   .copy-btn {
     margin-top: 16px;
-    border: 1px solid var(--green);
+    border: 1px solid var(--text);
     background: transparent;
-    color: var(--green);
+    color: var(--text);
     cursor: pointer;
     font-family: "SFMono-Regular", Consolas, monospace;
     font-size: 11px;
@@ -253,7 +253,7 @@
     padding: 8px 14px;
     text-transform: uppercase;
   }
-  .copy-btn:hover { background: var(--green); color: var(--bg); }
+  .copy-btn:hover { background: var(--green); color: var(--text); }
 
   footer {
     margin-top: 48px;
@@ -263,7 +263,7 @@
     font-family: "SFMono-Regular", Consolas, monospace;
     font-size: 12px;
   }
-  footer a { color: var(--pink); text-decoration: none; }
+  footer a { color: #8a405d; text-decoration: none; }
   footer a:hover { text-decoration: underline; }
 
   @media (max-width: 640px) {
@@ -284,14 +284,14 @@
 
 <div class="wrap">
 
-  <div class="boot">&gt; loading applicant_profile.exe<span class="caret"></span></div>
+  <div class="boot">&gt; vivek_biradar / portfolio<span class="caret"></span></div>
 
   <header class="masthead">
     <span class="bracket tl"></span><span class="bracket tr"></span><span class="bracket bl"></span><span class="bracket br"></span>
     <h1>VIVEK BIRADAR</h1>
-    <p class="role-line">Final-year CS student. Builds with <strong>frontier model APIs directly</strong> — not no-code tools.</p>
+    <p class="role-line">Computer Science undergraduate focused on <strong>full-stack development and AI-powered applications</strong>.</p>
     <div class="field-grid">
-      <div class="field"><span class="label">APPLYING_TO:</span><span class="val">AI Engineer Intern, Crework Labs</span></div>
+      <div class="field"><span class="label">FOCUS:</span><span class="val">Software development, Generative AI, and agentic AI</span></div>
       <div class="field"><span class="label">EMAIL:</span><a href="mailto:vivekbiradar2006@gmail.com">vivekbiradar2006@gmail.com</a></div>
       <div class="field"><span class="label">GITHUB:</span><a href="https://github.com/Vivek779-devlpr" target="_blank" rel="noopener">Vivek779-devlpr</a></div>
       <div class="field"><span class="label">LINKEDIN:</span><a href="https://linkedin.com/in/vivek-biradar-9228d53" target="_blank" rel="noopener">vivek-biradar-9228d53</a></div>
@@ -300,24 +300,24 @@
 
   <section>
     <div class="section-tag">// 01</div>
-    <h2 class="section-title">Why This Role</h2>
+    <h2 class="section-title">Profile</h2>
     <div class="intro-panel">
-      <p>My work integrates LLM APIs <span class="hl">directly</span> into production interfaces — no Zapier, no Make, no n8n. Every project below required the model to reason correctly under real constraints, not simply move data between two connected tools.</p>
-      <p>What I haven't yet done is point that at someone else's operational workflow — an inbox, a form, a calendar. That's precisely the gap this internship closes. I follow model releases closely enough to know what became possible last week that wasn't the week before, and I want to convert that awareness into shipped work on a weekly cadence.</p>
+      <p>I am a Computer Science undergraduate with practical experience building full-stack web applications and AI-powered products. My project work includes React, Next.js, Python, SQL, REST API integration, and Git/GitHub workflows.</p>
+      <p>I am interested in Generative AI, large language models, agentic AI, and modern software engineering, with a focus on building useful applications and improving through hands-on projects.</p>
     </div>
   </section>
 
   <section>
     <div class="section-tag">// 02</div>
-    <h2 class="section-title">Shipped</h2>
+    <h2 class="section-title">Selected Projects</h2>
 
     <div class="entry">
       <div class="entry-head">
         <h3>CareerOS</h3>
         <span class="status"><span class="dot"></span>LIVE</span>
       </div>
-      <p class="summary">An AI career intelligence platform. A user submits their current role and skill set, selects a target role, and the system maps the gap into a structured recommendation and learning path.</p>
-      <p class="detail">The interesting problem wasn't the interface — it was a reasoning failure in the recommendation engine. When the target role sat close to the current one, output quality was strong. When the gap was large — Software Engineer to CEO, for example — the model kept anchoring on the user's existing technical skills instead of the target role's actual requirements. I isolated the failure and rebuilt the prompt against five distinct strategies — plain instruction, role assignment, added context and motivation, few-shot examples, and step-by-step decomposition — comparing outputs at each stage until the recommendation logic consistently reflected the target role rather than the one being left behind.</p>
+      <p class="summary">Career guidance application developed in the context of my FlyRank Frontend AI Engineering internship. Its live onboarding collects a current role and skills, a target role, and learning preferences before requesting a career map.</p>
+      <p class="detail">Prompt iteration addressed recommendation drift when a target role differed from the user's existing skills. I refined role-focused context and checked responses against role transitions; validation was practical iteration rather than a formal benchmark.</p>
       <div class="entry-links">
         <a href="https://career-os-lyart-three.vercel.app/" target="_blank" rel="noopener">VIEW LIVE</a>
         <a class="secondary" href="https://github.com/Vivek779-devlpr/CareerOS" target="_blank" rel="noopener">SOURCE</a>
@@ -329,24 +329,24 @@
         <h3>MinDoc-AI</h3>
         <span class="status"><span class="dot"></span>LIVE</span>
       </div>
-      <p class="summary">Converts scattered technical material — code, notes, API references, half-finished docs — into structured documentation and summaries.</p>
-      <p class="detail">Developers typically already have the information they need; it simply isn't organized into something readable. MinDoc-AI processes the raw material and generates that structure directly, removing the manual writing step entirely. The underlying pattern — unstructured input in, a clean documented artifact out, no manual step between — is close to the shape of workflow this role is built around.</p>
+      <p class="summary">Document-focused knowledge workspace whose live interface surfaces a dashboard, notes, documents, collections, AI Search, daily summaries, and a knowledge graph.</p>
+      <p class="detail">This description reflects the areas presented by the deployed interface and does not assume that every route or AI workflow is fully implemented.</p>
       <div class="entry-links">
         <a href="https://mindoc-ai.vercel.app/" target="_blank" rel="noopener">VIEW LIVE</a>
         <a class="secondary" href="https://github.com/Vivek779-devlpr/MinDoc-Project" target="_blank" rel="noopener">SOURCE</a>
       </div>
     </div>
 
-    <div class="also-building"><span class="tag">ALSO_BUILDING:</span> MarketMind — a market analytics tool combining real dataset uploads with AI-generated insights and forecasting. Still in active development; no public link yet, but I can walk through it directly.</div>
+    <div class="also-building"><span class="tag">CONCEPT:</span> MarketMind — a Generative AI-powered sales and marketing intelligence platform for SMEs. Its technology context includes React, Vite, Supabase, Groq, and Gemini APIs; analytics capabilities are exploratory and are not presented as complete features.</div>
   </section>
 
   <section>
     <div class="section-tag">// 03</div>
-    <h2 class="section-title">For The Email</h2>
+    <h2 class="section-title">Profile Summary</h2>
     <div class="pitch-panel">
-      <span class="pitch-label">&gt; payload — 3-4 lines, ready to paste</span>
-      <p id="pitchText">I build directly on frontier model APIs rather than chaining no-code tools, because that's the only way to actually understand what a new model release unlocks. On CareerOS, I diagnosed and corrected an LLM reasoning failure by testing five distinct prompting strategies until the output was reliable. I work solo, ship quickly, and document every build as I go — which maps closely onto what this role requires. I'd rather spend the next few months inside the model-release cycle than reading about it afterward.</p>
-          <button class="copy-btn" id="copyBtn" type="button" aria-label="Copy pitch text">COPY TEXT</button>
+        <span class="pitch-label">PROFILE SUMMARY</span>
+        <p id="pitchText">I am a Computer Science undergraduate with practical project experience in full-stack web development and AI-powered applications. My work and learning include React, Next.js, Python, SQL, REST APIs, Git, and GitHub. I am interested in Generative AI, LLMs, agentic AI, and modern software engineering.</p>
+        <button class="copy-btn" id="copyBtn" type="button" aria-label="Copy profile summary">COPY SUMMARY</button>
     </div>
   </section>
 
@@ -364,12 +364,12 @@
         btn.textContent = 'COPIED';
         btn.classList.add('copied');
         setTimeout(function(){
-          btn.textContent = 'COPY TEXT';
+          btn.textContent = 'COPY SUMMARY';
           btn.classList.remove('copied');
         }, 1800);
       }).catch(function(){
         btn.textContent = 'COPY FAILED';
-        setTimeout(function(){ btn.textContent = 'COPY TEXT'; }, 1600);
+        setTimeout(function(){ btn.textContent = 'COPY SUMMARY'; }, 1600);
       });
     } else {
       btn.textContent = 'NO CLIPBOARD';
